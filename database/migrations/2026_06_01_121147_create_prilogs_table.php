@@ -12,7 +12,7 @@ return new class extends Migration
     public function up(): void
     {
         Schema::create('prilogs', function (Blueprint $table) {
-            $table->ulid('id')->primary();
+            $table->id();
             $table->boolean('vidliv')->default(false);
             $table->string('path')->nullable();
             $table->string('url', 2048)->nullable();

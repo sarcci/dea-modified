@@ -12,7 +12,7 @@ return new class extends Migration
     public function up(): void
     {
         Schema::create('klucen_zbors', function (Blueprint $table) {
-            $table->ulid('id')->primary();
+            $table->id();
             $table->string('zbor')->unique();
             $table->timestamps();
         });

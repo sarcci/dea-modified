@@ -12,7 +12,7 @@ return new class extends Migration
     public function up(): void
     {
         Schema::create('mentors', function (Blueprint $table) {
-            $table->ulid('id')->primary();
+            $table->id();
             $table->string('ime');
             $table->string('prezime');
             $table->string('titula')->nullable();

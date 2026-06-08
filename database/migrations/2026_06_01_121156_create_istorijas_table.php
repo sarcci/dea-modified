@@ -12,7 +12,7 @@ return new class extends Migration
     public function up(): void
     {
         Schema::create('istorijas', function (Blueprint $table) {
-            $table->ulid('id')->primary();
+            $table->id();
             $table->text('opis', 65535);
             $table->string('tip');
             $table->foreignUlid('dosie_id')->constrained('dosies')->cascadeOnDelete();

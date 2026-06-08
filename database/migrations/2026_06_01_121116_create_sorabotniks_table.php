@@ -12,7 +12,7 @@ return new class extends Migration
     public function up(): void
     {
         Schema::create('sorabotniks', function (Blueprint $table) {
-            $table->ulid('id')->primary();
+            $table->id();
             $table->string('ime', 255);
             $table->foreignUlid('dosie_id')->constrained('dosies')->cascadeOnDelete();
             $table->timestamps();

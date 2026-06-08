@@ -2,7 +2,6 @@
 
 namespace App\Models;
 
-use Illuminate\Database\Eloquent\Concerns\HasUlids;
 use Illuminate\Database\Eloquent\Model;
 use Illuminate\Database\Eloquent\Relations\BelongsTo;
 use Illuminate\Database\Eloquent\Relations\HasMany;
@@ -12,8 +11,6 @@ use Illuminate\Database\Eloquent\Attributes\Fillable;
 #[Fillable(['inv_broj','reden_broj', 'godina', 'etnicki_predel_id'])]
 class Dosie extends Model
 {
-    use HasUlids;
-
     public function predel(): BelongsTo
     {
         return $this->belongsTo(EtnickiPredel::class, 'etnicki_predel_id');

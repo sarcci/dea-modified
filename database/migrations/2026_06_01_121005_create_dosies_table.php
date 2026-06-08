@@ -12,7 +12,7 @@ return new class extends Migration
     public function up(): void
     {
         Schema::create('dosies', function (Blueprint $table) {
-            $table->ulid('id')->primary();
+            $table->id();
             $table->string('inv_broj', 255)->unique();
             $table->integer('reden_broj');
             $table->year('godina');

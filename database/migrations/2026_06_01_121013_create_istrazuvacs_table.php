@@ -12,7 +12,7 @@ return new class extends Migration
     public function up(): void
     {
         Schema::create('istrazuvacs', function (Blueprint $table) {
-            $table->ulid('id')->primary();
+            $table->id();
             $table->string('ime');
             $table->string('prezime');
             $table->boolean('e_student')->default(true);

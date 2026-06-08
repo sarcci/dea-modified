@@ -12,7 +12,7 @@ return new class extends Migration
     public function up(): void
     {
         Schema::create('etnicki_predels', function (Blueprint $table) {
-            $table->ulid('id')->primary();
+            $table->id();
             $table->string('ime');
             $table->integer('broj');
             $table->foreignUlid('igroorno_podracje_id')->constrained('igroorno_podracjes')->cascadeOnDelete();
