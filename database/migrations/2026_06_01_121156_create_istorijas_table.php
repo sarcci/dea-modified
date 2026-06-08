@@ -15,8 +15,8 @@ return new class extends Migration
             $table->id();
             $table->text('opis', 65535);
             $table->string('tip');
-            $table->foreignUlid('dosie_id')->constrained('dosies')->cascadeOnDelete();
-            $table->foreignUlid('user_id')->constrained('users')->cascadeOnDelete();
+            $table->foreignId('dosie_id')->constrained('dosies')->cascadeOnDelete();
+            $table->foreignId('user_id')->constrained('users')->cascadeOnDelete();
             $table->timestamps();
         });
     }

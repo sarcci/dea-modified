@@ -12,8 +12,8 @@ return new class extends Migration
     public function up(): void
     {
         Schema::create('dosie_mentor', function (Blueprint $table) {
-            $table->foreignUlid('dosie_id')->constrained('dosies')->cascadeOnDelete();
-            $table->foreignUlid('mentor_id')->constrained('mentors')->cascadeOnDelete();
+            $table->foreignId('dosie_id')->constrained('dosies')->cascadeOnDelete();
+            $table->foreignId('mentor_id')->constrained('mentors')->cascadeOnDelete();
             $table->primary(['dosie_id', 'mentor_id']);
             $table->timestamps();
         });

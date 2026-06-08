@@ -16,7 +16,7 @@ return new class extends Migration
             $table->string('inv_broj', 255)->unique();
             $table->integer('reden_broj');
             $table->year('godina');
-            $table->foreignUlid('etnicki_predel_id')->constrained()->cascadeOnDelete();
+            $table->foreignId('etnicki_predel_id')->constrained()->cascadeOnDelete();
             $table->timestamps();
         });
     }

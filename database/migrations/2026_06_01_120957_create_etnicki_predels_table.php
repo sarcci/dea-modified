@@ -15,7 +15,7 @@ return new class extends Migration
             $table->id();
             $table->string('ime');
             $table->integer('broj');
-            $table->foreignUlid('igroorno_podracje_id')->constrained('igroorno_podracjes')->cascadeOnDelete();
+            $table->foreignId('igroorno_podracje_id')->constrained('igroorno_podracjes')->cascadeOnDelete();
             $table->timestamps();
             $table->softDeletes();
         });

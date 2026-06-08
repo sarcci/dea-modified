@@ -14,7 +14,7 @@ return new class extends Migration
         Schema::create('naseleno_mestos', function (Blueprint $table) {
             $table->id();
             $table->string('ime', 255);
-            $table->foreignUlid('dosie_id')->constrained('dosies')->cascadeOnDelete();
+            $table->foreignId('dosie_id')->constrained('dosies')->cascadeOnDelete();
             $table->timestamps();
         });
     }

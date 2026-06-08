@@ -16,8 +16,8 @@ return new class extends Migration
             $table->boolean('vidliv')->default(false);
             $table->string('path')->nullable();
             $table->string('url', 2048)->nullable();
-            $table->foreignUlid('dosie_id')->constrained('dosies')->cascadeOnDelete();
-            $table->foreignUlid('tip_id')->nullable()->constrained('tips')->nullOnDelete();
+            $table->foreignId('dosie_id')->constrained('dosies')->cascadeOnDelete();
+            $table->foreignId('tip_id')->nullable()->constrained('tips')->nullOnDelete();
             $table->timestamps();
         });
     }
