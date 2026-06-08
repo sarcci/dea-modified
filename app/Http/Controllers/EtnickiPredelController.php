@@ -44,13 +44,13 @@ class EtnickiPredelController extends Controller
         $validated = $request->validate([
             'ime'      => ['required', 'unique:etnicki_predels', 'string', 'max:255'],
             'broj'     => ['required', 'unique:etnicki_predels', 'integer'],
-            'podracje' => ['required', 'exists:igroorno_podracjes,id'],
+            'igroorno_podracje_id' => ['required', 'exists:igroorno_podracjes,id'],
         ]);
 
         $predel = EtnickiPredel::create([
             'ime' => $validated['ime'],
             'broj' => $validated['broj'],
-            'igroorno_podracje_id' => $validated['podracje']
+            'igroorno_podracje_id' => $validated['igroorno_podracje_id']
         ]);
  
         return redirect('/predeli');
