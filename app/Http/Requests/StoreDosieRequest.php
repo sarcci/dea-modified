@@ -24,7 +24,7 @@ class StoreDosieRequest extends FormRequest
     public function rules(): array
     {
         return [
-            // 'reden_broj'            => ['required', 'integer', 'max:9999'],
+            'reden_broj'            => ['required', 'unique:dosies', 'integer'],
             'godina'                => ['required', 'integer', 'digits:4', 'min:1900', 'max:' . (date('Y') + 1)],
             'istrazuvaci'           => ['required', 'array', 'min:1'],
             'istrazuvaci.*'         => ['required', 'string', 'max:255', 'regex:/^\S+\s+\S+/'],

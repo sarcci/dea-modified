@@ -30,6 +30,17 @@
             Полето етнички предел е задолжително.
         </div>
     @enderror
+    
+    <div>
+        <label for="reden_broj">Реден број</label>
+        <input type="number" name="reden_broj" id="reden_broj" value="{{ old('reden_broj') }}">
+    </div>
+
+    @error('reden_broj')
+        <div style="color: red;">
+            Внесениот реден број е невалиден.
+        </div>
+    @enderror
 
     <div>
         <label for="godina">Година</label>
@@ -41,13 +52,6 @@
             Внесете валидна година.
         </div>
     @enderror
-    
-<!--
-    <div>
-        <label for="reden_broj">Реден број</label>
-        <input type="number" name="reden_broj" id="reden_broj" value="{{ old('reden_broj') }}">
-    </div>
--->
     <hr>
 
     <div>

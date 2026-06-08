@@ -30,11 +30,10 @@ class StoreDosie extends Controller
         $etnicki_predel_id = $validated['etnicki_predel_id'];
         $etnicki_predel_broj = EtnickiPredel::find($etnicki_predel_id)->broj;
         $godina = $validated['godina'];
-        //$reden_broj = $validated['reden_broj'];
-        
+        $reden_broj = $validated['reden_broj'];
+
         // Set the inventaren broj
 
-        $reden_broj = Dosie::latest()->where('etnicki_predel_id', $etnicki_predel_id)->value('reden_broj') + 1 ?? 1;
         $inv_broj = $etnicki_predel_broj . '/' . $reden_broj . '-' . $godina;
         
 
